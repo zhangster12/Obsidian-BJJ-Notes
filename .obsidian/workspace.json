@@ -4,326 +4,111 @@
     "type": "split",
     "children": [
       {
-        "id": "c92bd86b859139d4",
+        "id": "da3fe15521ff0d22",
         "type": "tabs",
         "children": [
           {
-            "id": "9199d30fbe9a51f2",
+            "id": "e8ea9fd9b4f80e76",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nodes/Submissions/Armbar/Armbar.md",
+                "file": "Nodes/Sweeps/Butterfly Sweep.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Armbar"
+              "title": "Butterfly Sweep"
             }
           },
           {
-            "id": "168f43138db43209",
+            "id": "53042d5f2261aa7a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nodes/Submissions/Armbar/Armbar.md",
+                "file": "Nodes/Escapes/Knee Elbow Escape.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Armbar"
+              "title": "Knee Elbow Escape"
             }
           },
           {
-            "id": "6aeda65f0b969b99",
+            "id": "0045e9401d02f4d8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nodes/Positions/Mount/High Mount.md",
+                "file": "Nodes/Transitions/Gramby Roll.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "High Mount"
+              "title": "Gramby Roll"
             }
           },
           {
-            "id": "38ca4edc512c0ade",
+            "id": "034fbd89fd9fb510",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nodes/Submissions/Ezekiel Choke.md",
+                "file": "Nodes/Positions/Trap Triangle.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ezekiel Choke"
+              "title": "Trap Triangle"
             }
           },
           {
-            "id": "eda0e7847c58cc2e",
+            "id": "a666f9d361c9d782",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nodes/Guards/Lapel-Lasso Guard.md",
+                "file": "Nodes/Positions/Knee On Belly.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Lapel-Lasso Guard"
+              "title": "Knee On Belly"
             }
           },
           {
-            "id": "e38c5736263deb1a",
+            "id": "47ffc5406e67b6d4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nodes/Takedowns/Osoto Gari.md",
+                "file": "Nodes/Escapes/Kipping Escape.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Osoto Gari"
-            }
-          },
-          {
-            "id": "4dfb201ea046d823",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Submissions/Triangle Choke/Triangle Choke (Back).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Triangle Choke (Back)"
-            }
-          },
-          {
-            "id": "e5bd9f97cdd6bdbc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Submissions/Triangle Choke/Triangle Choke (Mount).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Triangle Choke (Mount)"
-            }
-          },
-          {
-            "id": "96ebebba8336e1e9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Submissions/Bicep Slicer.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Bicep Slicer"
-            }
-          },
-          {
-            "id": "d3a94f612dee6d61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Guards/Lasso Guard.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Lasso Guard"
-            }
-          },
-          {
-            "id": "037eb0be154d8dad",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Guards/Shin-on-Shin Spider Guard.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Shin-on-Shin Spider Guard"
-            }
-          },
-          {
-            "id": "4e1caa2f2beb79b4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Concepts/Self-Frames.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Self-Frames"
-            }
-          },
-          {
-            "id": "452a4f4166ccc696",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Concepts/Crossface.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Crossface"
-            }
-          },
-          {
-            "id": "17b9de156e012865",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Submissions/Arm Triangle.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Arm Triangle"
-            }
-          },
-          {
-            "id": "8cf79ec5a7739e17",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Sweeps/Split Sweep.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Split Sweep"
-            }
-          },
-          {
-            "id": "9d77f641bc95360b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Concepts/Top Hand Position.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Top Hand Position"
-            }
-          },
-          {
-            "id": "750e14c7ab8fb496",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Takedowns/Standing Body Lock.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Standing Body Lock"
-            }
-          },
-          {
-            "id": "5b8e59f039d5a926",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Submissions/Guillotine/Guillotine.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Guillotine"
-            }
-          },
-          {
-            "id": "72b28451749a7928",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Positions/Back.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Back"
-            }
-          },
-          {
-            "id": "775706c984e7386c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Guards/K-guard/Standing K-guard.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Standing K-guard"
-            }
-          },
-          {
-            "id": "ba61133f4e072f0d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nodes/Submissions/Kimura/Kimura (Side Control).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Kimura (Side Control)"
+              "title": "Kipping Escape"
             }
           }
         ],
-        "currentTab": 18
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -343,7 +128,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -355,10 +142,10 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "long ste",
+                "query": "escape",
                 "matchingCase": false,
                 "explainSearch": true,
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
               },
@@ -506,49 +293,48 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "markdown-importer:Open format converter": false,
       "daily-random-note:Daily Random Note": false
     }
   },
-  "active": "72b28451749a7928",
+  "active": "53042d5f2261aa7a",
   "lastOpenFiles": [
+    "Nodes/Guard Passes/Smash Pass.md",
+    "Nodes/Positions/Trap Triangle.md",
+    "Nodes/Positions/Knee On Belly.md",
+    "Nodes/Escapes/Kipping Escape.md",
     "Nodes/Sweeps/Butterfly Sweep.md",
-    "Nodes/Guards/K-guard/K-guard.md",
-    "Nodes/Guard Passes/Long Step.md",
-    "Nodes/Guards/De La Riva.md",
-    "Nodes/Guards/K-guard/Kneeling K-guard.md",
-    "Nodes/Guards/K-guard/Standing K-guard.md",
-    "Nodes/Takedowns/Standing Body Lock.md",
-    "Nodes/Submissions/Guillotine/Guillotine.md",
-    "Nodes/Submissions/Kimura/Kimura (Side Control).md",
-    "Nodes/Submissions/Kimura/Kimura.md",
-    "Nodes/Guards/Deep DLR-X Guard.md",
-    "Nodes/Submissions/Guillotine/Arm-out Guillotine.md",
-    "Nodes/Submissions/Guillotine/Arm-in Guillotine.md",
-    "Concepts/Top Hand Position.md",
-    "Nodes/Sweeps/Split Sweep.md",
-    "Nodes/Submissions/Arm Triangle.md",
-    "Movements/Back Roll.md",
-    "Nodes/Submissions/Triangle Choke/Triangle Choke (Back).md",
-    "Hitchhiker Escape.md",
-    "Crucifix.md",
-    "Concepts/Crossface.md",
-    "Concepts/2-on-1.md",
-    "Matrix.md",
+    "Nodes/Escapes/Knee Elbow Escape.md",
+    "Nodes/Escapes/Hitchhiker Escape 1.md",
+    "Nodes/Escapes/Hitchhiker Escape.md",
+    "Nodes/Escapes/Ghost Escape.md",
+    "Nodes/Escapes/Bridge & Roll Escape.md",
+    "Nodes/Submissions/Kimura/Kimura (North-South).md",
+    "Nodes/Guards/Lapel-Lasso Guard.md",
+    "Nodes/Guards/Butterfly Guard.md",
+    "Nodes/Guards/Seated Guard.md",
+    "Nodes/Transitions/Gramby Roll.md",
+    "Nodes/Transitions/Collar Drag.md",
+    "Nodes/Guard Passes/Tripod Pass.md",
+    "Nodes/Positions/Reverse Triangle (Guard).md",
+    "Nodes/Positions/North-South.md",
+    "Nodes/Guard Passes/São Paulo Pass.md",
+    "Nodes/Guard Passes/Leg Drag.md",
+    "Nodes/Guard Passes/Knee Cut.md",
+    "Nodes/Guard Passes/Leg Weave.md",
+    "Nodes/Guard Passes/Shin Slice.md",
+    "Nodes/Guard Passes/Shin Pin.md",
+    "Concepts/Default Principle.md",
+    "Contents.base",
+    "Untitled.base",
     "Nodes/Guards/K-guard",
-    "Concepts/Self-Frames.md",
-    "Concepts/Frames.md",
-    "Nodes/Submissions/Anaconda Choke.md",
     "Pasted image 20260315114713.png",
     "Nodes/Submissions/Wrist Lock",
-    "Contents.base",
     "Untitled",
     "Movements",
     "Nodes/Positions/Mount/desktop.ini",
     "Nodes/Positions/Mount",
     "Nodes/Submissions/Armbar",
     "Nodes/Submissions/Triangle Choke",
-    "Nodes/Positions/Turtle",
     "Pasted image 20250617002332.png",
     "Pasted image 20250113140713.png",
     "Untitled 1.canvas",

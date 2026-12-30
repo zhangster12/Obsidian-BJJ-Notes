@@ -14,11 +14,12 @@ The <u>KOB</u>, or <u>Knee Ride</u>, is a floating pin where you use your knee t
 ## Troubleshooting
 - 
 # Transitioning
-- **Far underhook**: If the bottom player is pushing with their far arm, underhook and step over the head for [Armbar](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FArmbar) or [Kimura](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FKimura).
+1. Submission available →
+	- Bottom player pushes your knee with their far arm; underhook and step over their head and all the way around → [[Armbar (Spiderweb)]]
+	- Underhook and step over their head → [[Kimura (North-South)]]
+2. 
 ## Grips
 - [[Brabo Grip]]:
-## Submissions
-- [[Kimura (North-South)]]:
 # Counter
 - **Block the knee**: Prevent the top player’s knee from cutting across your stomach.
 

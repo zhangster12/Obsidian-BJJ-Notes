@@ -6,19 +6,23 @@ The <u>Knee Elbow Escape</u> is an escape from [Mount](obsidian://open?vault=Obs
 ## Positions
 - [Mount](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FMount): If the top player has advanced to [High Mount](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FHigh%20Mount), then this escape is ineffective.
 # Keys
+- **Frames**: Keeping your elbow and hand as a frame across the top player’s hip is the most important part, as it prevents them from advancing the position.
 - Bump the top player forward.
-- Keep your elbows tight, which prevents them from advancing into [High Mount](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FHigh%20Mount), [Armbar](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FArmbar), or [Mounted Triangle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FMounted%20Triangle).
 - Be on your side.
 - Push their knee out and collect their leg.
 - Frame their opposite biceps.
 ## Troubleshooting
 - 
 # Transitioning
+1. Escape completed, guard available →
+	- [[3-4 Guard]]
+	- [[Half Guard]]
+	- [[Closed Guard]]
+2. Escape defended, escape to a different guard →
+	- 
 ## Guards
 - [[Ashi Garami]]: If the top player places their weight onto one leg, the opposite leg is light; shrimp into [Ashi](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FAshi%20Garami). [Link](https://www.youtube.com/watch?v=RBSxb-WJ1QE)
 - [[Butterfly Guard]]:
-- [[Closed Guard]]:
-- [[Half Guard]]:
 # Counter
 ## Positions
 - [[Technical Mount]]: When the bottom player has shifted to their side, you can move with them. [Link](https://youtu.be/3sSLmjwOLmE?si=Laou-2LGzl-49mTP&t=84)

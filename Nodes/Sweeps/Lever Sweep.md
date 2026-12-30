@@ -3,7 +3,6 @@ The <u>Lever Sweep</u> is a sweep from [Half Guard](obsidian://open?vault=Obsidi
 
 ![Lever Sweep](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98ad1d0e-4410-409d-b963-6cb9b1dfa58a_968x546.gif)
 # Setup
-## Guards
 - [Half Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FHalf%20Guard): If the passer is [Chest-to-Chest](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FChest-to-Chest%20Half%20Guard) or threatening head control.
 # Keys
 - Plant your feet on the outside of the passer’s knee and back-heel.
@@ -13,16 +12,19 @@ The <u>Lever Sweep</u> is a sweep from [Half Guard](obsidian://open?vault=Obsidi
 ## Troubleshooting
 - 
 # Transitioning
-- **Passer posts arm/leg**: Transition to [Butterfly-Half Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FChest-to-Chest%20Half%20Guard), [Butterfly Sweep](obsidian://open?vault=Obsidian-BJJ-Notes&file=Sweeps%2FButterfly%20Sweep), [Closed Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FClosed%20Guard), [Half Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FHalf%20Guard).
-## Guards
-- [[Butterfly-Half Guard]]:
-- [[Chest-to-Chest Half Guard]]: Sweep into the top position.
-- [[Closed Guard]]: Extract your inside leg and wrap it around.
-- [[Half Guard]]: (1) Sweep into the top position or (2) reestablish frames.
-## Positions
-- [[Mount]]: ([1](https://youtu.be/81OLg2IPSl4?si=HE83Wi27V9AYrOf9&t=15)) Grab the outside leg and step over as you sweep.
-## Sweeps
-- [[Butterfly Sweep]]: Sweep to the other side after inserting the hook.
+1. Sweep completed, dominant position established →
+	- Grab the outside leg and step over as you sweep ([1](https://youtu.be/81OLg2IPSl4?si=HE83Wi27V9AYrOf9&t=15)) → [[Mount]]
+2. Sweep completed, cannot advance →
+	- [[Chest-to-Chest Half Guard]]
+	- [[Half Guard]]
+3. Sweep defended, passer posts arm or leg →
+	1. Chain to a different sweep →
+		- Sweep to the other side after inserting the hook → [[Butterfly Sweep]]
+		- Underhook → [[Knee Tap Sweep]], [[Rollover Sweep]]
+	2. Transition to a different guard →
+		- Extract your inside leg and wrap it around → [[Closed Guard]]
+		- Reestablish frames → [[Half Guard]]
+		- [[Butterfly-Half Guard]]
 # Defense
 - **Keep your weight back**: Don’t load yourself onto the guard player.
 - **Arm post**: Free your arm and post.

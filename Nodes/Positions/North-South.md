@@ -8,14 +8,19 @@
 # Keys
 - **Heavy pressure**: Tripoding will create a lot of pressure on your opponent.
 # Transitioning
+1. Submissions available →
+	- [[North-South Choke]]
+2. Transition to another dominant position →
+	- [[Front Headlock]]
+	- 
 ## Positions
 - [[Front Headlock]]: When the bottom player rolls onto their front.
 - [[S-mount]]:
 - [[Side Control]]:
 ## Submissions
-- [[Kimura (North-South)]]:
-- [[North-South Choke]]:
+- [[Kimura (North-South)]]: 
 # Escape
+- Turtle
 - 
 # Variations
 - **Kneeling**:

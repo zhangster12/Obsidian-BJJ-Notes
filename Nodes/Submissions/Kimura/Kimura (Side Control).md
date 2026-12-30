@@ -10,13 +10,13 @@ This variation of the [[Kimura]] is done from Side Control.
 - Side Control:
 # Core Mechanics
 - Step over the head:
-- 
+- São Paulo Pass: Upon completion of the pass, press their arm twoards their head.
 ## Troubleshooting
 - 
 # Transitioning
 - 
 # Escape/Defense/Counter
-- 
+- Grab your own gi: arm
 # References
 - 
 # Tags

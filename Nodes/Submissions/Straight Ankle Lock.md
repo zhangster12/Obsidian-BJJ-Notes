@@ -24,6 +24,7 @@ The <u>Straight Ankle Lock</u>, or <u>Achilles Lock</u>, is a leg lock that targ
 - **Elbow deep**: This puts less pressure on the Achilles tendon.
 - **Wrist deep**: Meet the blade of your wrist at the opponent’s Achilles. You can either grab your other hand or your own lapel.
 - Figure 4:
+- Bridhing up
 ## Positions
 - [Back](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FBack): ([1](https://www.youtube.com/shorts/arbm5b1_Qog)) In the body triangle, trap the outside foot and pin it to the ground.
 # References

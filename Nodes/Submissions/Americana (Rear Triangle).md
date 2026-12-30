@@ -1,6 +1,8 @@
 # Overview
+
+![Americana](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwRdnalgoYUjfXyhaclVuXjxRE-63Ese-E-A&s)
 # Entry/Setup
-- 
+- Rear Triangle:
 # Passing
 - 
 # Core Mechanics
@@ -14,4 +16,4 @@
 # References
 - 
 # Tags
-{insert tags} #hide
+#gi #nogi #submission #americana #reartriangle

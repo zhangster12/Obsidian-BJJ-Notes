@@ -32,21 +32,29 @@
 - **Off balancing**: Bring your knees to your chest first, then float them away, while framing on the hip and with a Cross Collar Grip.
 - **Far foot too far**: If their far foot is too far to grab, (1) cross your feet, pinch the knees, and turn yourself in the direction. (2) Use a Deep DLR hook.
 # Transitioning
-- **Off balancing overhead**: ([1](https://youtu.be/F7uZnNpPy8Y?si=_eWaPjGcvoTt24HK&t=13)) To take the passer’s [Back](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FBack).
-- **Off balancing onto their hands**: To [Wrestle-up](obsidian://open?vault=Obsidian-BJJ-Notes&file=Transitions%2FWrestle-up), [Triangle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FTriangle%20Choke), or take the [Back](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FBack) AOJ style. [Link](https://www.youtube.com/watch?v=uEGGBDJRTaw)
+1. Off balancing onto their hands →
+	- Dominant positions available →
+		- [[Back]]: 
+	- Submissions available →
+		- Plant your outside foot on their hip ([Link](https://www.youtube.com/watch?v=uEGGBDJRTaw)) → [[Triangle Choke (Guard)]]
+	- Transitions available →
+		- [[Wrestle-up]]
+	- Guards available →
+		- [[Ashi Garami]]
+		- [[X-guard]]
+2. Off balancing overhead →
+	- [[Back]] ([Link](https://youtu.be/F7uZnNpPy8Y?si=_eWaPjGcvoTt24HK&t=13))
+3. Off balancing onto their back →
+
+4. Off balancing them away →
+	- Sweeps available →
+		- [[Split Sweep]]
+	- Guards available →
+		- [[Sit Up Guard]]
+
 - **Off balance onto their back**: To come up to top position. Grab their far foot to assist in sweeping.
-## Guards
-- [[Ashi Garami]]:
-- [[Sit Up Guard]]:
-## Positions
-- [[Nodes/Positions/Back]]:
-## Submissions
-- [[Triangle Choke (Guard)]]:
 ## Sweeps
-- [[Split Sweep]]:
 - [[Tripod Sweep]]:
-## Transitions
-- [[Wrestle-up]]:
 # Variations
 - [[Deep DLR-X Guard]]: If the passer back steps. One drawback is it locks you inside sweeping.
 - Reverse DLR:

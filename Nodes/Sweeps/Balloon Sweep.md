@@ -10,8 +10,7 @@ The <u>Balloon Sweep</u> is a sweep where you send the passer over your head.
 ## Troubleshooting
 - 
 # Transitioning
-## Positions
-- [[Mount]]: Roll into top position.
+1. Sweep completed, dominant position established → [[Mount]]
 # Defense
 - Tuck your chin.
 # References

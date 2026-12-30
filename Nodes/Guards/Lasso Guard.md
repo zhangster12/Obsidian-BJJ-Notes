@@ -8,10 +8,12 @@ The <u>Lasso Guard</u> is an open guard where you use your leg and sleeve contro
 # Retention
 - **Lasso hook**: Turn the hook outwards.
 - **Strip grips**: If the passer has grips, strip them.
+- Flaring knees out
 ## Troubleshooting
 - 
 # Passing
 - **Tight elbows**: Pull your elbow as far back. The guard player has to extend your arm.
+- Push elbow deep to prevent flaring
 ## Passes
 - [[Knee Cut]]:
 # Variations

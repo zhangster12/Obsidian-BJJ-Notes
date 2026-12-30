@@ -9,9 +9,9 @@ The <u>Cow Catcher</u> is a move from Front headlock, using a chin strap grip an
 ## Troubleshooting
 - 
 # Transitioning
-## Positions
-- [[Knee On Belly]]:
-- [[Side Control]]:
+1. Transition completed, dominant position established → 
+	- [[Knee On Belly]]
+	- [[Side Control]]
 # Defense
 - 
 # References

@@ -16,7 +16,7 @@
 - [[Smash Pass]]: If their knee is pointed towards your inside knee.
 - [[X-pass]]:
 ## Positions
-- [[1-4 Guard]]: If the guard player is pushing their knee away, push their top knee down and squat down. You pass into [1/4 Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Nodes%2FGuards%2F1-4%20Guard) if they cross their legs.
+- [[3-4 Guard]]: If the guard player is pushing their knee away, push their top knee down and squat down. You pass into [1/4 Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Nodes%2FGuards%2F1-4%20Guard) if they cross their legs.
 # Keys
 - Pinch the guard player’s leg.
 - Squat on their foot.

@@ -1,5 +1,5 @@
 # Overview
-The <u> Lucas Lepri Knee Cut</u> is the variation of the [Knee Cut](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guard%20Passes%2FKnee%20Cut) done by Lucas Lepri. [Link](https://www.youtube.com/watch?v=3IqCi1GXmOg)
+The <u>Lucas Lepri Knee Cut</u> is the variation of the [Knee Cut](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guard%20Passes%2FKnee%20Cut) done by Lucas Lepri. [Link](https://www.youtube.com/watch?v=3IqCi1GXmOg)
 
 ![Knee Cut](https://cdn.evolve-mma.com/wp-content/uploads/2022/08/knee-slice-pass-bjj.jpg)
 # Entry

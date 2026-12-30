@@ -25,13 +25,17 @@ The <u>X-guard</u> is when your legs are controlling a passer’s leg like an X.
 - [[Straight Ankle Lock]]:
 - [[Triangle Choke (Guard)]]:
 ## Sweeps
-- [[Tripod Pass]]: Lower one hook to the passer’s foot and push the other at the hip. [Link](https://www.youtube.com/watch?v=5SkgNz0iwbw)
+- [[Tripod Pass]]: Lower one hook to the passer’s foot and push the other at the hip[^1].
 ## Transitions
-- [[Wrestle-up]]: Get the passer’s hands to the mat then both of their pants.
+- [[Wrestle-up]]: *If* the passer’s hands are on the mat, or you get their hands to the mat.
+	→ [Back](obsidian://open?vault=Obsidian-BJJ-Notes&file=Nodes%2FPositions%2FBack): *If* they drive back into you. Pass their leg over your head.
 # Variations
 - [[Ashi Garami]]: 
 - Modified X-guard: Sometimes called butterfly-x guard. The top leg is hooking at the near side hip for control. [Link](https://www.youtube.com/watch?v=5YiH8ggmM4I&t=11s)
 # References
-- 
+[^1]: https://www.youtube.com/watch?v=5SkgNz0iwbw
+
 # Tags
 #gi #guard 
+
+

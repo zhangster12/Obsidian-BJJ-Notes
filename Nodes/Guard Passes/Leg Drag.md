@@ -17,17 +17,20 @@ The <u>Leg Drag</u> is a pass where you control the guard player's hip by dragg
 - Grip onto the lapel (inside) and horse collar (outside) (gi).
 - If they’re framing your shoulder, move behind the frame and block with your chest.
 - **Head position**: Pin the far shoulder with your head.
-## Troubleshooting
-- 
 # Transitioning
+1. Pass completed, dominant position established →
+	- Secure an underhook and overhook on the opposite side of the legs → [[Scarf Hold]]
+	- Guard player turns their back to the mat → [[Side Control]]
+2. Pass defended, chain to a different pass →
+	- Guard player squares with you → [[Circle Pass]]
+	- [[Smash Pass]]
 ## Positions
 - [[Nodes/Positions/Back]]: If the guard player goes to [Turtle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FTurtle%20Guard).
-- [[Scarf Hold]]:
-- [[Side Control]]:
 - [[Turtle]]: If you’re the guard player trying to avoid getting passed.
 # Defense
 - **Re-guard**: Get your legs back in front. Frame across their neck, then post on your other elbow to bridge and create space.
-## Transitions
+
+## Transition
 - [[Half Gramby Roll]]:
 ## Positions
 - [[Turtle]]:

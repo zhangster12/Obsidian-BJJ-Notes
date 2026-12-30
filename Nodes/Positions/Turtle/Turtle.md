@@ -10,6 +10,13 @@ The <u>Turtle</u> is a defensive position where you expose your back and curling
 ## Troubleshooting
 - Bottom player gets their back to the mat: Use your knee as a wedge, chair sit, and take their Back.
 # Transitioning
+1. Control head and arm, submissions available →
+	- [[Anaconda Choke]]
+	- [[Arm-in Guillotine]]
+	- [[D'arce Choke]]
+
+
+
 - **Power half Nelson**: Lower the bottom player’s head while elevating their triceps.
 - **Armpit and horse collar grip**:
 - **Armpit and triceps grip**: Simultaneously push their triceps away and pull their armpit.

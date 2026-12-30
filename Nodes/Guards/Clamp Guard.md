@@ -19,7 +19,7 @@
 - 
 # Transitioning
 ## Positions
-- [[Reverse Triangle]]:
+- [[Reverse Triangle (Guard)]]:
 - [[Trap Triangle]]: If the passer postures up.
 - [[Turtle]]: If they free their arm.
 ## Submissions

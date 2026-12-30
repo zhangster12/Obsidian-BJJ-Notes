@@ -9,6 +9,7 @@
 # Applications
 ## Guards
 - [[Butterfly Guard]]: By inserting your hooks into their thigh, you can sweep and off-balance.
+- [[De La Riva]]:
 ## Sweeps
 - [[Butterfly Sweep]];
 

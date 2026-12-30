@@ -4,7 +4,9 @@ The <u>Top Lock</u> is a variation of [Closed Guard](obsidian://open?vault=Obsid
 ![Top Lock](https://bjj-notes.com/wp-content/uploads/2022/10/top_lock_re-size.gif)
 # Entry
 ## Guards
-- [Closed Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FClosed%20Guard): (1) Grab the cross collar and sleeve and pull them towards you as you push off their hip and cut an ankle. (2) Throw your legs over their shoulder very quickly.
+- [Closed Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FClosed%20Guard)
+	1. Grab the cross collar and sleeve and pull them towards you as you push off their hip and cut an ankle. (2) Throw your legs over their shoulder very quickly.
+	2. Make them defend the cross collar grip, then pull the arm across.
 # Passing
 - 
 # Retention
@@ -15,14 +17,20 @@ The <u>Top Lock</u> is a variation of [Closed Guard](obsidian://open?vault=Obsid
 ## Troubleshooting
 - **Passer grabs your collar**: Counter grip them by grabbing the same side collar and shelving their elbow, which causes their elbow to bend once you pull them towards you.
 # Transitioning
-- **Passer pulls arm out**: Transition to [Reverse Triangle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FReverse%20Triangle) or [Triangle Choke](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FTriangle%20Choke).
+1. Passer drives their shoulder in →
+	- [[Arm Drag]]
+	- [[Closed Guard]]
+	- [[Pendulum Sweep]]
+2. Passer pulls their arm out →
+	- [[Reverse Triangle (Guard)]]
+	- [[Trap Triangle]] → [[Triangle Choke (Guard)]]
+3. Passer bends their arm →
+	- 
 - **Bent arm**: Transition to Americana or Kimura.
 - **Extended arm**: Transition to
 ## Guards
-- [[Closed Guard]]: If the passer drives their shoulder in.
 - [[K-guard]]: Underhook one of their legs.
 ## Positions
-- [[Reverse Triangle]]: If the passer pulls their arm out.
 - [[Trap Triangle]]: If the passer pulls their arm out, use this as a hub to transition to other [Triangle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FTriangle%20Choke) variations.
 ## Submissions
 - [[Americana]]: Hyper-externally rotate the passer’s arm.

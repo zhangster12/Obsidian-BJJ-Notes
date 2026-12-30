@@ -9,7 +9,7 @@ Thus, John Danaher has devised the <u>Straightjacket System</u>, which takes adv
 - [[Spinal Alignment on the Back]]:
 	- [[Diagonal Control]]:
 	- [[Head Trap]]:
-- [[2-on-1]]: Pin the arm on the side of the strangle hand, but you need to fall to the side of your underhook or trap the arm in Turtle.
+- [[Concepts/2-on-1]]: Pin the arm on the side of the strangle hand, but you need to fall to the side of your underhook or trap the arm in Turtle.
 - [[High Percentage Submissions]]:
 ## Troubleshooting
 - 

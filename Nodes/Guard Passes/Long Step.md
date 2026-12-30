@@ -8,21 +8,26 @@ The <u>Long Step</u> is a pass that disentangles you away from the legs of the g
 ## Positions
 - [HQ](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FHeadquarters):
 # Keys
-- **Grips**: ([1](https://www.youtube.com/watch?v=2FIBw6DJgAw&t=7s)) Grab a collar and pant grip in the gi or head and ankle for no-gi.
-- **Shift back**: If you lean forward, you place your weight onto the guard player, making it easy for them to sweep you.
-- 
-- Drop the knee and elbow, then hips to the mat, while stepping the leg out.
-- Then tripod.
+1. **Establish your grips**:
+	- Brabo and Pant Grip
+	- Collar and Pant Grip
+	- Head and Ankle Grip
+2. **Pull their head**: This pulls them close, preventing them from getting away.
+3. **Shift back**: If you lean forward, you place your weight onto the guard player, making it easy for them to sweep you.
+4. **Execute the pass**: Drop your elbow and knee, then hips to the mat, while stepping your leg out. Once you’ve disentangled from their legs, then tripod.
 ## Troubleshooting
-- **Passer comes up**: Stay on your toes, point your knee towards them, and drive your head into them after you complete the pass.
+- **Passer comes up**: Stay on your toes, keep your heel to your butt, point your knee towards them, and drive your head into them after you complete the pass.
 # Transitioning
+1. Pass completed, dominant position established →
+	- Transfer the hand that’s on the pants to the hip, then pull up on the collar to expose their back → [[Back]]
+	- [[Knee On Belly]]
+	- [[North-South]]
+	- Keep control of the leg or switch to bottom leg control and push them over → [[Side Control]]
+2. Pass defended, chain to a different pass →
+	- Guard player follows you with their legs → [[Leg Drag]]
 ## Passes
 - [[Leg Drag]]: If the guard player maintains connection to the legs.
 	- [DLR](obsidian://open?vault=Obsidian-BJJ-Notes&file=Nodes%2FGuards%2FDe%20La%20Riva): 
-## Positions
-- [[Back]]: Transfer the hand that’s on the pants to the hip, then pull up on the collar to expose their back.
-- [[Knee On Belly]]:
-- [[Side Control]]: Keep control of the leg or switch to the bottom pant grip and push the bottom player over.
 # Defense
 - Frame at the passer’s shoulder.
 # Variations

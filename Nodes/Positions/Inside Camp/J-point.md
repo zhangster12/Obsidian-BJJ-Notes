@@ -22,6 +22,7 @@ The <u>Low Head Inside Camp</u> or <u>J-point</u> is a position in which the gua
 ## Troubleshooting
 - 
 # Escape
+- Frames: Frame at the shoulder and prevent their from lowering theri head.;
 - If you can’t pummel your outside leg and frame at the shoulder, you can bring your knees in by pummeling underneath the passer’s armpit.
 # References
 - 

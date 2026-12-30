@@ -14,20 +14,23 @@ The <u>Knee Cut</u>, or <u>Knee Slice</u>, is a pass where you uses your near kn
 - Point your knee at the stomach so when they redirect it, it goes to the floor.
 - Walk their hips back.
 ## Troubleshooting
-- **Knee shield**: ([1](https://www.youtube.com/shorts/Hy0XYZMV0vo)) Punch out the knee. (2) Push the knee to the side as you slightly turn away. (3) Reset by getting your knee back to center. (4) Punch your fist to mat and grab over the back of the guard player’s head or collar, then shin slice out.
+- Guard player uses a knee shield:
+	1. ([1](https://www.youtube.com/shorts/Hy0XYZMV0vo)) Punch out the knee.
+	2. Push the knee to the side as you slightly turn away.
+	3. Reset by getting your knee back to center.
+	4. Punch your fist to mat and grab over the back of the guard player’s head or collar, then shin slice out.
 # Transitioning
+1. Pass completed, dominant position established → [[Side Control]]
+2. Pass defended, chain to a different pass →
+	- [[Long Step]]
+	- Passer uses a knee shield → [[Leg Weave]]
 ## Guards
 - [[Reverse Half Guard]]: Free your knee line, underhook the top arm, then back step. [Link](https://www.youtube.com/watch?v=pnnJGKrDKWU) 
 ## Passes
-- [[Leg Weave]]:
-- [[Long Step]]:
-	- Lasso:
-	- Shallow Lasso:
 - [[Shin Slice]]: If the guard player has a [RDLR](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FReverse%20DLR) hook, pop the hook.
-## Positions
-- [[Side Control]]:
 ## Submissions
 - [[Loop Choke]]: If the guard player attempts to underhook. [Link](https://www.youtube.com/watch?v=7ZNd3w5m1xs)
+- darce
 # Defense
 - Knee shield.
 - Outside pant grip (gi) or foot grip (no-gi).

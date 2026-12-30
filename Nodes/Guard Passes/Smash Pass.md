@@ -3,26 +3,27 @@ The <u>Smash Pass</u> is a pass where you force the guard player’s legs to sta
 
 ![Smash Pass](https://evolve-mma.com/wp-content/uploads/2022/05/smash-pass.jpg)
 # Entry
-## Guards
 - [Butterfly Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FButterfly%20Guard): Shift one knee past your centerline.
-## Positions
 - [HQ](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FHeadquarters):
 # Keys
+1. 
 - **Ankle position**: Don’t be on your toes to better pin the guard player’s leg. This is less important in the gi.
+- **Head position**: Press your head underneath their shin to pin and prevent them from escaping and reaching your legs.
 - When shifting, post with the inside hand.
 - Press all your weight onto their legs and position your chest over their knees.
 - Staple their feet with your legs.
 - Wedge your outside hand between the mat and their back.
 ## Troubleshooting
-- **Guard player grabs your outside leg**: Use a crossface to push their head away from their knees as you sprawl.
+- **Guard player grabs your outside leg**:
+	1. **Crossface**: Use a crossface to push their head away from their knees as you sprawl.
 # Transitioning
-## Passes
-- [[Leg Drag]]: If the guard player closes their knee-elbow space.
-## Positions
-- [[Mount]]: If the guard player opens their knee-elbow space.
-- [[Side Control]]:
-## Transitions
-- [[Berimbolo]]: Bring your outside to the guard player’s hip above their knee.
+1.  Pass completed, dominant position established →
+	- Guard player leaves a knee-elbow gap → [[Mount]]
+	- [[Side Control]]
+2. Pass defended, chain to another pass →
+	- [[Leg Drag]]: Guard player closes their knee-elbow space.
+3. Pass defended, transition to another move →
+	- [[Berimbolo]]: Bring your outside leg to the guard player's hip above their knee.
 # Defense
 - Outside pant grip.
 # Variations

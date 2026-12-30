@@ -11,7 +11,7 @@ The <u>Leg Weave</u> is a pressure pass that depends on properly pinning the gua
 # Keys
 - 
 - Grab a collar and pant grip (gi).
-- Drive your shoulder into their hip. This distrubutes over pressure over the leg.
+- **Shoulder pressure**: Drive your shoulder into their hip to smash the legs together.
 - Tripod up then hip out, shin slice, then out
 ## Troubleshooting
 - 

@@ -3,7 +3,7 @@ The <u>Buggy Choke</u> is a mix of a leg and arm triangle choke that is usually 
 
 ![Buggy Choke](https://cdn.evolve-mma.com/wp-content/uploads/2023/03/buggy-choke.jpg)
 # Entry/Setup
-- 
+- Side Control
 # Passing
 - 
 # Core Mechanics

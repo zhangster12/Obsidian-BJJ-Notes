@@ -1,5 +1,5 @@
 # Overview
-The <u>Triangle Choke</u> is a choke that encircles the passer's neck and arm with the legs in a configuration similar to a triangle.
+The <u>Triangle Choke</u> is a choke from guard that encircles the passer's neck and arm with the legs in a configuration similar to a triangle.
 
 ![Triangle Choke](https://gumacliftonnj.com/wp-content/uploads/2023/06/Mastering-the-Triangle-Choke-Essential-Tips-and-Variations.png)
 # Entry
@@ -19,16 +19,20 @@ The <u>Triangle Choke</u> is a choke that encircles the passer's neck and arm wi
 - **Cut the angle**: Underhook the leg or arm. 
 - **Block the shoulder**: Kip at their shoulder to pack it back. 
 - **Leg direction**: Point your legs in the same direction and press your far quad into their neck.
+1. Posture control:
+2. 
 ## Troubleshooting
-- **Passer stacks you**: Frame against your own leg while shoulder walking back before you cut an angle. [Link](https://www.youtube.com/watch?v=krq1YLXOZWs)
+- Passer stacks you:
+	1. [[Self-Frames]]: Frame against your own leg while shoulder walking back before you cut an angle. [Link](https://www.youtube.com/watch?v=krq1YLXOZWs)
 # Transitioning
-## Submissions
-- [[Armbar (Temp)]]:
-- [[Omoplata]]: If they place their arm behind you.
+1. Submission defended, chain to a different submission:
+	- Passer falls to their back → [[Triangle Choke (Mount)]]
+	- Passer places their arm behind you → [[Omoplata]]
+	- Passer’s arm is across your centerline → [[Armbar (Guard)]]
+2. Submission defended, transition to another guard:
+	- Passer brings their arm inside → [[Closed Guard]]
 # Escape
 - Frame on the hips and posture as high as possible to pop your shoulder out.
-## Guards
-- [[Closed Guard]]: Bring your other arm inside.
 # Variations
 - Back Triangle:
 - [[Triangle Choke (Mount)]]:

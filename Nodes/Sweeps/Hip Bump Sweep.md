@@ -13,10 +13,11 @@ The <u>Hip Bump Sweep</u> is a technique that unbalances the passer towards a di
 ## Troubleshooting
 - 
 # Transitioning
-- **Passer posts their arm**: Transition to [Reverse Triangle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FReverse%20Triangle) or [Triangle Choke](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FTriangle%20Choke).
+1. Sweep completed, dominant position established → [[Mount]]
+2. Sweep defended, submission available:
+	- Passer posts their arm → [Reverse Triangle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FReverse%20Triangle), [[Triangle Choke (Guard)]]
 ## Positions
-- [[Mount]]: If you complete the sweep.
-- [[Reverse Triangle]]:
+- [[Reverse Triangle (Guard)]]:
 ## Submissions
 - [[Kimura]]: If the passer drives into you.
 - [[Triangle Choke (Guard)]]:

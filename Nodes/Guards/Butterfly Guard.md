@@ -3,9 +3,10 @@ The <u>Butterfly Guard</u> is one of the simplest, yet most effective open guard
 
 ![Butterfly Guard](https://cdn.fugu.com/lc-59/images/curriculum/ls_00000657_01.jpg)
 # Entry
-- If the passer is on their knees, then insert two hooks in their thighs.
+- When the passer is on their knees and square to you, insert two hooks in their thighs.
 # Passing
 - Force the guard player onto their back.
+- Pin one leg to the mat.
 ## Passes
 - [[Front Body Lock Pass]]:
 - [[Smash Pass]]:
@@ -13,8 +14,8 @@ The <u>Butterfly Guard</u> is one of the simplest, yet most effective open guard
 # Retention
 - **Off balancing**: <u>Butterfly Guard</u> is used to off balance or sweep. Break the passer’s posture to load them onto you.
 - **Forward shift**: When the passer flattens you out, forward shift by extending your hooks (not too far out) as you sit up, then bring your legs back in front.
-- **Sticky hooks**:
-- **Knees to chest**: 
+- **Sticky hooks**: Follow the passer with your feet to maintain attachments.
+- **Knees to chest**: Keep your knees to your chest so the passer can’t extend your legs away.
 - **Hips in line**: Be square to them. This prevents your knees from being smashed.
 # Transitioning
 ## Grips
@@ -38,8 +39,8 @@ The <u>Butterfly Guard</u> is one of the simplest, yet most effective open guard
 - Head and arm
 - Collar/sleeve with a foot on the hip
 ## Foot Position
-- **2 hooks**: This is the most common configuration, where both feet are hooked onto the passer’s thighs.
-- **1 hook, 1 foot outside**: In this configuration, one hook is hooked on their thigh, while the other is outside their knee. The advantage is that the outside foot is already in sweeping position.
+- **2 hooks**: The most common configuration; both feet are hooked onto the passer’s thighs.
+- **1 hook, 1 foot outside**: One hook is hooked on their thigh, while the other is outside their knee; the outside foot is already in sweeping position.
 # References
 - 
 # Tags

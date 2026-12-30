@@ -3,7 +3,7 @@
 
 ![Cross Body Control](https://cdn.evolve-mma.com/wp-content/uploads/2025/01/bjj-diagonal-control.jpg)
 # Core Mechanics
-- **Overhook and underhook**: While using a seat belt, pinch your elbows with one in front of your opponent’s shoulder, and one behind. Your elbows are the tools controlling them, not the clasp of your hands. This is important because you’ll have to open your hands to strangle.
+- **Overhook & Underhook**: While using a seat belt, pinch your elbows with one in front of your opponent’s shoulder, and one behind. Your elbows are the tools controlling them, not the clasp of your hands. This is important because you’ll have to open your hands to strangle.
 - **Hooks**: While on the [[Nodes/Positions/Back]], hooks prevent lower body movement. If you only have one hook and one hand, they have to be on opposite sides. If there are no hands, two overhooks, or two underhooks, then you have both hooks.
 # Applications
 

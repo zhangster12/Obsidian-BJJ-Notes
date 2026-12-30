@@ -22,4 +22,4 @@
 # References
 - 
 # Tags
-#gi #guard 
+#gi #nogi #guard 

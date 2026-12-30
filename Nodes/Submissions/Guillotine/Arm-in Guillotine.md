@@ -7,8 +7,6 @@ The <u>Guillotine</u> is a choke that places your opponent’s head under your a
 - [Closed Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FClosed%20Guard):
 ## Positions
 - [Mount](obsidian://open?vault=Obsidian-BJJ-Notes&file=Positions%2FMount):
-# Passing
-- 
 # Keys
 - 
 ## Troubleshooting

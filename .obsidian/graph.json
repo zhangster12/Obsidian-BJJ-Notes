@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-tag: #hide tag:#straightjacketsystem  ",
+  "search": "-tag: #hide ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -88,6 +88,6 @@
   "repelStrength": 20,
   "linkStrength": 0,
   "linkDistance": 500,
-  "scale": 0.05384173635435406,
+  "scale": 0.052998001370810455,
   "close": false
 }

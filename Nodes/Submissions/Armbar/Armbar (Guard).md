@@ -1,5 +1,5 @@
 # Overview
-This variation of an <u>Armbar</u> is from your guard.
+This variation of the [[Armbar]] is from your guard.
 
 ![Armbar from Guard (Gi)](https://www.grapplearts.com/wp-content/uploads/2014/04/armbar-from-guard.png)
 # Setup
@@ -9,6 +9,7 @@ This variation of an <u>Armbar</u> is from your guard.
 - [Closed Guard](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FClosed%20Guard): If their elbow is pulled past your centerline.
 - [Top Lock](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FTop%20Lock): (1) Bring your far knee across the passer’s face into a traditional <u>Armbar from Guard</u>, or (2) bring their elbow to your hip bone from [Top Lock](obsidian://open?vault=Obsidian-BJJ-Notes&file=Guards%2FTop%20Lock).
 ## Submissions
+- [[Omoplata]]:
 - [[Triangle Choke (Guard)]]: If the top player brings their other arm in, bring your outside leg over their head. 
 # Keys
 - **Head/upper body control**: Be heavy with your hamstrings on their head/upper body, and point your feet toward their head for extra pressure.
@@ -18,13 +19,13 @@ This variation of an <u>Armbar</u> is from your guard.
 - 
 # Transitioning
 ## Positions
-- [[Reverse Triangle]]: If the passer pulls their arm out.
+- [[Reverse Triangle (Guard)]]: If the passer pulls their arm out.
 - [[Trap Triangle]]: If the passer pulls their arm out, use this as a hub to transition to other [Triangle](obsidian://open?vault=Obsidian-BJJ-Notes&file=Submissions%2FTriangle%20Choke) variations.
 ## Submissions
-- [[Armbar (Temp)]]: If the passer falls over or grab their leg to sweep them over.
+- [[Armbar (Spiderweb)]]: If the passer falls over or grab their leg to sweep them over.
 - [[Triangle Choke (Guard)]]: If the passer pulls their arm out.
 # Defense
-- **Stack and pressure**:
+- **Stack and pressure**: 
 - 
 # References
 - [BJJ Techniques: The Perfect Armbar from Guard](https://www.infighting.ca/bjj/bjj-technique-how-to-do-the-perfect-armbar-from-guard/)
